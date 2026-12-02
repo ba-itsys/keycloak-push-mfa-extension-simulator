@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.13.10](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/compare/v1.13.9...v1.13.10) (2026-12-02)
+
+
+### Dependencies
+
+* **deps-dev:** Bump eslint from 10.15.0 to 10.16.0 ([d9a7a8b](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/d9a7a8be829a4c531c3e90b7ff2a1a440192225b))
+* **deps-dev:** Bump the typescript-eslint group across 1 directory with 2 updates ([857c0c5](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/857c0c5a832d8f8cb6b91bf6fab2a682928d8751))
+* **deps:** Bump com.nimbusds:nimbus-jose-jwt from 10.10 to 10.11 ([3bd3409](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/3bd3409866536625a9ece765efe3091a0bfc6cac))
+
 ## [1.13.9](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/compare/v1.13.8...v1.13.9) (2026-11-25)
 
 
