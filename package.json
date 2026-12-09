@@ -10,7 +10,7 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "jose": "6.2.18",
+    "jose": "6.3.0",
     "uuid": "14.0.3"
   },
   "devDependencies": {
