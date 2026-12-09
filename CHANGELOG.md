@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.13.11](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/compare/v1.13.10...v1.13.11) (2026-12-09)
+
+
+### Dependencies
+
+* **deps-dev:** Bump prettier from 3.10.1 to 3.10.2 ([c631b69](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/c631b69359c874e6f56399296189715a4145d33d))
+* **deps:** Bump jose from 6.2.18 to 6.3.0 ([8a57805](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/8a5780595e1f1a1e48fe67db655fd9b9c264d303))
+
 ## [1.13.10](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/compare/v1.13.9...v1.13.10) (2026-12-02)
 
 
