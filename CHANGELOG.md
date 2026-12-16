@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.13.11](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/compare/v1.13.10...v1.13.11) (2026-12-16)
+
+
+### Dependencies
+
+* **deps-dev:** Bump eslint from 10.16.0 to 10.17.0 ([ddf317a](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/ddf317a62bf33af28e0d688542532ce867b627a7))
+* **deps-dev:** Bump prettier from 3.10.1 to 3.10.2 ([c631b69](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/c631b69359c874e6f56399296189715a4145d33d))
+* **deps-dev:** Bump the typescript-eslint group with 2 updates ([3719dfb](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/3719dfb3d7e448b76a6530398e3e9bf4747ad283))
+* **deps:** Bump com.nimbusds:nimbus-jose-jwt from 10.11 to 10.11.1 ([567e27c](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/567e27c9c6a37494a1a92ee865e5d90c2b058986))
+* **deps:** Bump jose from 6.2.18 to 6.3.0 ([8a57805](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/8a5780595e1f1a1e48fe67db655fd9b9c264d303))
+* **deps:** Bump jose from 6.3.0 to 6.3.1 ([e479660](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/e479660d426fd7c01e7b4f595e29c73039fb6b00))
+* **deps:** Bump org.apache.httpcomponents.client5:httpclient5 ([5e0de50](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/5e0de5003d7238add7195a6953da4e58609cef30))
+
 ## [1.13.10](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/compare/v1.13.9...v1.13.10) (2026-12-02)
 
 
