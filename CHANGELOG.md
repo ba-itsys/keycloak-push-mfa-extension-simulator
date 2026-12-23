@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.13.12](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/compare/v1.13.11...v1.13.12) (2026-12-23)
+
+
+### Dependencies
+
+* **deps-dev:** Bump prettier from 3.10.2 to 3.10.3 ([2de15bb](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/2de15bb4d2148042c21349685cf8dbbbbc34f5e0))
+* **deps-dev:** Bump the typescript-eslint group with 2 updates ([ace1d82](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/ace1d82a3b0d80e73af8db6dee91a6aefb0b7918))
+* **deps:** Bump org.apache.httpcomponents.client5:httpclient5 ([e43107d](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/e43107d8de1346afb7125e27ba92d0f7852ba84b))
+* **deps:** Bump the springboot group with 2 updates ([daf0070](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/daf00701b304994750a934a13c692e0680375778))
+
 ## [1.13.11](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/compare/v1.13.10...v1.13.11) (2026-12-16)
 
 
