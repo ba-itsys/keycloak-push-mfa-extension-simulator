@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.13](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/compare/v1.13.12...v1.13.13) (2026-12-30)
+
+
+### Dependencies
+
+* **deps-dev:** Bump the typescript-eslint group with 2 updates ([7631aab](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/commit/7631aab24e39124551c018428fbcba70cd5db3bd))
+
 ## [1.13.12](https://github.com/ba-itsys/keycloak-push-mfa-extension-simulator/compare/v1.13.11...v1.13.12) (2026-12-23)
 
 
